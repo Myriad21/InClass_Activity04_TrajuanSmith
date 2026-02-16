@@ -271,7 +271,7 @@ class _CounterWidgetState extends State<CounterWidget> {
           const SizedBox(height: 12),
           ElevatedButton(onPressed: _clearHistory, child: const Text('Clear History')),
 
-        //Count History
+          //Count History
           const SizedBox(height: 12),
           const Align(
             alignment: Alignment.centerLeft,
